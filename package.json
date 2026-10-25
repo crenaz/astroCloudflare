@@ -48,5 +48,9 @@
     "vite": "^8.2.2",
     "ws": "^8.21.0",
     "yaml": "^2.8.3"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true,
+    "workerd@1.20261019.1": true
   }
 }
